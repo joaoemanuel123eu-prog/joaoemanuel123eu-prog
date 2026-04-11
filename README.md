@@ -6,7 +6,11 @@
 
 ---
 
+<div align="center">
 
+![Visits](https://komarev.com/ghpvc/?username=joaoEmanoel&label=Visits&color=0e75b6&style=flat)
+![Repos](https://badges.pufler.dev/repos/joaoEmanoel?color=brightgreen&style=flat&label=Repos)
+![Commits](https://badges.pufler.dev/commits/monthly/joaoEmanoel?color=orange&style=flat&label=Commits+this+month)
 
 </div>
 
@@ -87,3 +91,4 @@ Estudante do 2° semestre do curso de <strong>Análise e Desenvolvimento de Sist
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
 
 </div>
+
