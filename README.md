@@ -39,8 +39,7 @@ Estudante do 2° semestre do curso de <strong>Análise e Desenvolvimento de Sist
 
 <div align="center">
 
-<a href="https://github.com/joaoemanuel123eu-prog">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=joaoemanuel123eu-prog&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
+<a 
 </a>
 
 <a href="https://github.com/joaoemanuel123eu-prog">
