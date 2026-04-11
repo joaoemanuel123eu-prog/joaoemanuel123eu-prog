@@ -40,11 +40,7 @@ Estudante do 2° semestre do curso de <strong>Análise e Desenvolvimento de Sist
 <div align="center">
 
 
-</a>
 
-<a href="https://github.com/joaoemanuel123eu-prog">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaoemanuel123eu-prog&layout=compact&langs_count=6&theme=radical&hide_border=true"/>
-</a>
 
 </div>
 
@@ -54,17 +50,11 @@ Estudante do 2° semestre do curso de <strong>Análise e Desenvolvimento de Sist
 
 </div>
 
----
 
-## 🏆 GitHub Trophies
 
-<div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=joaoemanuel123eu-prog&theme=radical&no-frame=true&row=1&column=6)](https://github.com/joaoemanuel123eu-prog)
 
-</div>
 
----
 
 ## 📫 Contato
 
