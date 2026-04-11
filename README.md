@@ -70,7 +70,7 @@ Estudante do 2° semestre do curso de <strong>Análise e Desenvolvimento de Sist
 
 <div align="center">
 
-![Snake animation](https://github.com/joaoemanuel123eu-prog/joaoemanuel123eu-prog/blob/output/github-contribution-grid-snake-dark.svg)
+![Snake animation](https://github.com/joaoemanuel123eu-prog/joaoemanuel123eu-prog/raw/output/github-contribution-grid-snake.svg)
 
 </div>
 
