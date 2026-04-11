@@ -39,7 +39,7 @@ Estudante do 2° semestre do curso de <strong>Análise e Desenvolvimento de Sist
 
 <div align="center">
 
-<a 
+
 </a>
 
 <a href="https://github.com/joaoemanuel123eu-prog">
